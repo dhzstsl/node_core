@@ -83,7 +83,7 @@ uart_state_t Uart_Init(uart_dev_t *uart ,uart_init_t *init ,uint32_t qlen)
  */
 uart_state_t Uart_Snd_Byte(uart_dev_t *uart ,uint8_t data)
 {
-    return (uart->api->snd_byte(&uart->hal ,data) == 0) ? UART_NORMAL : UART_HAL_ERROR;
+    return (uart->api->snd_byte(&uart->hal ,data) == UART_HAL_NORMAL) ? UART_NORMAL : UART_HAL_ERROR;
 }
 
 /**
@@ -106,7 +106,14 @@ uart_state_t Uart_Snd_Stream(uart_dev_t *uart ,__user uint8_t *stream ,uint32_t 
  */
 uart_state_t Uart_Snd_String(uart_dev_t *uart ,__user const char *string)
 {
-    return (uart->api->snd_stream(&uart->hal ,(uint8_t *)string ,strlen(string) + 1) == 0) ? UART_NORMAL : UART_HAL_ERROR;
+    if ( !uart ) {
+        printf( " uart arg error \r\n " );
+    }
+    if ( !string )  
+    {
+        printf( " string arg error \r\n " );
+    }
+    return (uart->api->snd_stream(&uart->hal ,(uint8_t *)string ,strlen(string) + 1) == UART_HAL_NORMAL) ? UART_NORMAL : UART_HAL_ERROR;
 }
 
 /**
@@ -117,7 +124,7 @@ uart_state_t Uart_Snd_String(uart_dev_t *uart ,__user const char *string)
  */
 uart_state_t Uart_Set_Baud(uart_dev_t *uart ,uint32_t baud)
 {
-    return (uart->api->fix_baud(&uart->hal ,baud) == 0) ? UART_NORMAL : UART_HAL_ERROR;
+    return (uart->api->fix_baud(&uart->hal ,baud) == UART_HAL_NORMAL) ? UART_NORMAL : UART_HAL_ERROR;
 }
 
 /**
@@ -130,7 +137,7 @@ uart_state_t Uart_Set_Baud(uart_dev_t *uart ,uint32_t baud)
  */
 uart_state_t Uart_Set_Parity(uart_dev_t *uart ,uint32_t parity)
 {
-    return (uart->api->fix_parity(&uart->hal ,parity) == 0) ? UART_NORMAL : UART_HAL_ERROR;
+    return (uart->api->fix_parity(&uart->hal ,parity) == UART_HAL_NORMAL) ? UART_NORMAL : UART_HAL_ERROR;
 }
 
 /**
@@ -143,7 +150,7 @@ uart_state_t Uart_Set_Parity(uart_dev_t *uart ,uint32_t parity)
  */
 uart_state_t Uart_Set_Stop_Bit(uart_dev_t *uart ,uint32_t stop_bit)
 {
-    return (uart->api->fix_stop_bit(&uart->hal ,stop_bit) == 0) ? UART_NORMAL : UART_HAL_ERROR;
+    return (uart->api->fix_stop_bit(&uart->hal ,stop_bit) == UART_HAL_NORMAL) ? UART_NORMAL : UART_HAL_ERROR;
 }
 
 

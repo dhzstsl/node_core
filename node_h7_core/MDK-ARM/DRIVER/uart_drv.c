@@ -120,8 +120,14 @@ int Uart_Drv_Send_Byte(uart_drv_t *uart ,__user uint8_t data)
 int Uart_Drv_Send_Stream(uart_drv_t *uart ,__user uint8_t *data ,uint32_t len)
 {
     
-    if ( !uart || !data) return UART_HAL_ARG_ERROR;
-    if ( uart->init.ndrv < 1 ||  uart->init.ndrv > 8) return UART_HAL_ARG_ERROR;
+    if ( !uart || !data) {
+        printf( " uart or data arg error \r\n " );
+        return UART_HAL_ARG_ERROR;
+    }
+    if ( uart->init.ndrv < 1 ||  uart->init.ndrv > 8) {
+        printf( " ndrv arg error \r\n " );
+        return UART_HAL_ARG_ERROR;
+    }
     
     if ( HAL_UART_Transmit(&static_uart_data.huart[uart->init.ndrv] ,data ,len ,HAL_MAX_DELAY) != HAL_OK){
         return UART_HAL_HAL_ERROR;

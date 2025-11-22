@@ -28,6 +28,7 @@
 ".\node_h7_core\stm32h7xx_hal_uart_ex.o"
 ".\node_h7_core\system_stm32h7xx.o"
 ".\node_h7_core\misc.o"
+".\node_h7_core\cjson.o"
 ".\node_h7_core\beep_drv.o"
 ".\node_h7_core\i2c_drv.o"
 ".\node_h7_core\key_drv.o"

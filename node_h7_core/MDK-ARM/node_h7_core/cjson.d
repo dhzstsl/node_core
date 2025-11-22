@@ -1,0 +1,10 @@
+.\node_h7_core\cjson.o: MISC\cJSON.c
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\string.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\math.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\limits.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\ctype.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\float.h
+.\node_h7_core\cjson.o: MISC\cJSON.h
+.\node_h7_core\cjson.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h

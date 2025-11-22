@@ -45,4 +45,5 @@
 .\node_h7_core\misc.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h
 .\node_h7_core\misc.o: ../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h
 .\node_h7_core\misc.o: ./DRIVER/uart_drv.h
+.\node_h7_core\misc.o: MISC\cJSON.h
 .\node_h7_core\misc.o: ./MIDDLE/uart_mid.h

@@ -1,7 +1,7 @@
 #pragma once 
 
 #include "config.h"
-
+#include "cJSON.h"
 
 /**
  * @brief  debug ≥ı ºªØ
@@ -11,4 +11,4 @@
 int Debug_Init(uint32_t qlen);
 
 
-
+extern uart_dev_t debug;

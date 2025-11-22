@@ -65,3 +65,4 @@
 .\node_h7_core\app.o: ./MIDDLE/esp_mid.h
 .\node_h7_core\app.o: ./MIDDLE/mid_queue.h
 .\node_h7_core\app.o: ./MISC/misc.h
+.\node_h7_core\app.o: ./MISC/cJSON.h

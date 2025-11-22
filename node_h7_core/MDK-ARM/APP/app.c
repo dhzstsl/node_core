@@ -16,8 +16,30 @@ i2c_dev_t eeprom0 ,eeprom1;
 esp_t esp;
 
 TaskHandle_t Hreat;
+cJSON *Root;
 void Task_Hreat(void *arg)
 {   
+    Root = cJSON_CreateObject();
+    
+    if ( !Root ) {
+        printf("Root null\r\n");
+    }  
+    
+    cJSON_AddStringToObject(Root ,"value" ,"Hello");
+    
+    char *msg = cJSON_PrintUnformatted(Root);
+    
+    cJSON_Delete(Root); 
+    
+    if (Uart_Snd_String(&debug ,msg) == UART_NORMAL)
+    {
+        printf("normal\r\n");
+    }else {
+        printf("hal error\r\n");
+    }
+    
+    free(msg);
+    
     while (1)
     {
         Rgb_Control(&rgb0 ,RGB_Cyan);
