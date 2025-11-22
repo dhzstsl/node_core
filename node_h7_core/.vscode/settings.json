@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "drv_def.h": "c",
+        "stm32h7xx_hal.h": "c",
+        "beep_drv.h": "c",
+        "relay_drv.h": "c",
+        "rgb_drv.h": "c",
+        "i2c_mid.h": "c",
+        "mid_queue.h": "c",
+        "config.h": "c",
+        "uart_mid.h": "c",
+        "eeprom.h": "c",
+        "mid_def.h": "c",
+        "key_mid.h": "c",
+        "beep_mid.h": "c"
+    }
+}

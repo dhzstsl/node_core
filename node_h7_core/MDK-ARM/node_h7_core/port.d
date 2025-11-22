@@ -1,0 +1,12 @@
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+.\node_h7_core\port.o: D:\Keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\node_h7_core\port.o: D:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\node_h7_core\port.o: ../Core/Inc/FreeRTOSConfig.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+.\node_h7_core\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
